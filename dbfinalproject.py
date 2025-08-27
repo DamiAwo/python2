@@ -1,6 +1,7 @@
 import mysql.connector as sql
 #official MySQL driver
 import random as rd
+# import
 
 ##myql.connector methods fetchone,fethall,execute..etc
 class BankApp:                              ###blueprint for obj
