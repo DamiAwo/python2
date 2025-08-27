@@ -70,5 +70,15 @@ print(password_list)
 password = ""
 for char in password_list:
   password += char
+##This means: “Take each item (char) one by one from the list password_list.”
+
+#password += char
+#+= means add to what is already there.
+##First time: password = "A"
+##Second time: password = "A$"
+##Third time: password = "A$7"
+##Fourth time: password = "A$7z"
+##At the end, you get one single password string.
+
 
 print(f"Your password is: {password}")
